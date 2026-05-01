@@ -1,0 +1,28 @@
+<resources>
+    <complications>
+        <complication id="0" access="public"
+                      longLabel="@Strings.BtcEurLongLabel"
+                      shortLabel="@Strings.BtcEurShortLabel"
+                      icon="@Drawables.BtcIcon"
+                      glancePreview="true"
+                      value="@Strings.InitialValue">
+            <faceIt defaultText="@Strings.BtcEurFaceIt" />
+        </complication>
+        <complication id="1" access="public"
+                      longLabel="@Strings.BtcUsdLongLabel"
+                      shortLabel="@Strings.BtcUsdShortLabel"
+                      icon="@Drawables.BtcIcon"
+                      glancePreview="false"
+                      value="@Strings.InitialValue">
+            <faceIt defaultText="@Strings.BtcUsdFaceIt" />
+        </complication>
+        <complication id="2" access="public"
+                      longLabel="@Strings.BtcChangeLongLabel"
+                      shortLabel="@Strings.BtcChangeShortLabel"
+                      icon="@Drawables.BtcIcon"
+                      glancePreview="false"
+                      value="@Strings.InitialChange">
+            <faceIt defaultText="@Strings.BtcChangeFaceIt" />
+        </complication>
+    </complications>
+</resources>

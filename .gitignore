@@ -1,0 +1,25 @@
+# Connect IQ build output
+build/
+*.prg.debug.xml
+*-complications.json
+
+# Keep only distributable binaries/checksums from dist/
+dist/*
+!dist/*.prg
+!dist/SHA256SUMS.txt
+
+# Garmin developer signing keys - never publish these
+developer_key.der
+developer_key.pem
+*.der
+*.pem
+
+# Local/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs/temp
+*.log
+tmp/

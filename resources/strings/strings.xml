@@ -1,0 +1,14 @@
+<resources>
+    <string id="AppName">BTC Complication</string>
+    <string id="BtcEurLongLabel">Bitcoin EUR</string>
+    <string id="BtcEurShortLabel">BTC EUR</string>
+    <string id="BtcUsdLongLabel">Bitcoin USD</string>
+    <string id="BtcUsdShortLabel">BTC USD</string>
+    <string id="BtcChangeLongLabel">Bitcoin 24h</string>
+    <string id="BtcChangeShortLabel">BTC 24h</string>
+    <string id="BtcEurFaceIt">BTC EUR</string>
+    <string id="BtcUsdFaceIt">BTC USD</string>
+    <string id="BtcChangeFaceIt">0.0%</string>
+    <string id="InitialValue">0.0 k</string>
+    <string id="InitialChange">0.0%</string>
+</resources>

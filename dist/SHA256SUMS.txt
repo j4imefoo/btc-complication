@@ -1,0 +1,4 @@
+be659d4417729ea55eec66e93c66991d5d18a57d0371ac240ee32eb4a9292d19  dist/BtcComplication-fr255m-v012.prg
+72ac0848af00e23bfe979b08db794d0ea8a0e466de0ddf55379680b7c79bb908  dist/BtcComplication-fr255sm-v012.prg
+0c80857ca976e37194b306367b93fe9c79d132ecddc70bfc2f6080d8ea02824b  dist/BtcComplication-fr255s-v012.prg
+3bb8731bb0a2bd6362a7e8dffddc56eb792eb5dd99d40ab2cec3fec9c3d83634  dist/BtcComplication-fr255-v012.prg
